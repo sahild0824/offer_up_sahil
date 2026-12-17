@@ -51,3 +51,12 @@ option in each slot:
 3. **Sunday about 8:30 AM:** inactives for the 10 AM games. If Love is out, start Goff (Sunday night).
 4. **Sunday about 11:35 AM:** late inactives. If Lamb or Pickens is out, put Hall in before his
    1:05 PM kickoff.
+
+## Waivers (Thursday afternoon, from the ESPN available-player screenshots)
+
+| Position | Best available | vs yours | Verdict |
+|---|---|---|---|
+| D/ST | **Packers** (vs MIA): FP DST2, 9.4 | Bucs DST5 (8.1); Steelers DST7 (8.1, bench) | **Add Packers, drop the Steelers, start Packers.** MIA is implied for 14.5 (GB -13.5) vs NO's 18. ESPN has Packers 6.9 vs Bucs 7.9, so this is a modest edge, but the Steelers cost nothing to drop. |
+| K | ESPN likes Smack 9.7, Tucker 9.6, McManus 9.5 | McPherson K7, 9.0 (FP) | **Keep McPherson.** FP ranks Smack K21, Tucker K19, McManus K12; CIN-CAR has the slate's highest total (55.5). |
+| TE | Tremble 9.0, Higbee 8.3 (ESPN) | Otton 9.2 (ESPN), TE11 (FP) | **Keep Otton.** |
+| FLEX | Bucs player vs NO, 14.2 ESPN (cut off in the screenshot; likely Bucky Irving). Also R. Sanders 12.5, RJ Harvey 12.1 (Q), Sampson 11.7 | Pickens 14.0 ESPN, WR15 (FP) | **Keep Pickens.** If the Bucs player is Irving, FantasyPros projects him at only 3.7, a sign of an injury question; check his status before considering him. |
