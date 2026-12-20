@@ -60,3 +60,28 @@ option in each slot:
 | K | ESPN likes Smack 9.7, Tucker 9.6, McManus 9.5 | McPherson K7, 9.0 (FP) | **Keep McPherson.** FP ranks Smack K21, Tucker K19, McManus K12; CIN-CAR has the slate's highest total (55.5). |
 | TE | Tremble 9.0, Higbee 8.3 (ESPN) | Otton 9.2 (ESPN), TE11 (FP) | **Keep Otton.** |
 | FLEX | Bucs player vs NO, 14.2 ESPN (cut off in the screenshot; likely Bucky Irving). Also R. Sanders 12.5, RJ Harvey 12.1 (Q), Sampson 11.7 | Pickens 14.0 ESPN, WR15 (FP) | **Keep Pickens.** If the Bucs player is Irving, FantasyPros projects him at only 3.7, a sign of an injury question; check his status before considering him. |
+
+## Sunday morning check (12/20)
+
+Data refreshed with the FantasyPros Sunday scrape and the final injury report. **No changes to the
+lineup.**
+
+**Injury report**
+- **Burrow:** no designation; Zac Taylor says he is good to go
+  ([Fantasy Footballers](https://www.thefantasyfootballers.com/news/653877/joe-burrow-cleared-for-week-15/)).
+  This is good news for Hubbard, Brown and McPherson.
+- **Samaje Perine:** questionable (hip, DNP), so there should be more work for Chase Brown.
+- **No designation:** Hubbard (full practice), Lamb, Pickens, Tate and Otton.
+- **Gordon:** questionable (ankle). Stays benched.
+- **Miami:** Malik Willis is questionable (groin), with Kyle McCord behind him.
+- **Micah Parsons:** limited, no designation.
+
+**Engine on Sunday's data**
+- Love 21.3 vs Goff 16.3.
+- At FLEX, Pickens 14.5 vs Hall 12.5. Sean Tucker is 8.0 on the engine (FantasyPros has him at RB16,
+  14.4), but he played 9% of snaps before this week. Keep Pickens.
+
+**Still to check**
+- I could not find a live Lambeau forecast. Check the app or NWS before 10 AM PT, and switch to Goff
+  only if steady wind is 20+ mph or snow is heavy.
+- Late inactives: if Pickens or Lamb is out, put Hall in before 1:05 PM PT.
